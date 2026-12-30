@@ -16,3 +16,27 @@ the terminal.
 
 Controls: WASD / arrows move · mouse turns · click or Ctrl fires ·
 Space opens doors · Shift runs · 1 / 2 switch weapon.
+
+## pacman/
+
+**PAC-MAN '80** — the original 1980 arcade maze in one JavaScript file:
+blue neon walls, dots and power pellets, Blinky/Pinky/Inky/Clyde with their
+own hunting personalities, cherries, lives, levels and GAME OVER.
+
+Play it by opening `pacman/index.html`, or find it hidden inside
+[sajjadjalise.github.io](https://sajjadjalise.github.io/) — type `pacman`
+in the terminal.
+
+Controls: Enter starts · arrows / WASD move · swipe on touch.
+
+## mario/
+
+**MARIO '85** — World 1-1 in one JavaScript file: blue sky, brick and ?
+blocks, pipes, coins, Goombas to stomp, a flag and castle at the end,
+lives, timer and GAME OVER.
+
+Play it by opening `mario/index.html`, or find it hidden inside
+[sajjadjalise.github.io](https://sajjadjalise.github.io/) — type `mario`
+in the terminal.
+
+Controls: Enter starts · arrows move · Space jumps · Shift runs.
