@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARIO '80 — Sajjad Jalise</title>
+<style>
+  body{background:#5c94fc;color:#fff;font-family:monospace;margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;box-sizing:border-box}
+  h1{margin:0;letter-spacing:.18em}
+  p{color:#b8b8b8;margin:0;text-align:center}
+  canvas{width:min(94vw,640px);height:auto;background:#000;border:2px solid #e52521}
+  a{color:#ffe600}
+</style>
+</head>
+<body>
+  <h1>MARIO</h1>
+  <div id="marioOverlay">
+    <canvas id="marioCanvas" width="560" height="660" aria-label="Pac-Man game. Press Enter to start."></canvas>
+  </div>
+  <p>Press Enter · arrows move · Space jumps · Shift runs · <a href="../">all games</a></p>
+  <script src="mario.js"></script>
+  <script>window.SajjadMario && window.SajjadMario.start();</script>
+</body>
+</html>
